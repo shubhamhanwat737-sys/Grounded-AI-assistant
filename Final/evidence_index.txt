@@ -1,0 +1,57 @@
+# Project Evidence Index
+
+## 1. Project Brief
+Location: Brief/
+
+Contains:
+- Project brief
+- Quality criteria
+
+## 2. Research and Source Documents
+Location: Research/
+
+Contains:
+- Source table
+- Starter kit raw files
+- Approved club handbook
+
+## 3. Prompt Development
+Location: Build/
+
+Contains:
+- System_Prompt_v1.txt
+- System_Prompt_v2.txt
+
+## 4. Testing and Evaluation
+Location: Test/
+
+Contains:
+- grounded_assistant_test_set_v1.csv
+- Prototype_Transcript_v1.txt
+- Prototype_Transcript_v2.txt
+- evaluation_sheet.csv
+- evaluation_sheet_v2.csv
+- failure_taxonomy.txt
+- test_results_summary.txt
+- comparison_v1_v2.txt
+- change_log_v1_v2.txt
+- escalation_design.txt
+- regression_check.txt
+- checkpoint5_summary.txt
+
+#### 5. Final Documentation
+Location: Final/
+
+Contains:
+- README.md
+- setup_and_testing_guide.txt
+- limitations_and_reflection.txt
+- evidence_index.txt
+- file-index.csv
+- demo_script.txt
+
+## 6. Evidence Summary
+
+The project includes source documentation, two system prompt versions, actual prototype transcripts, test cases, evaluation results, improvement records, regression checks, and final documentation.
+
+These files provide evidence of the project development and testing process.

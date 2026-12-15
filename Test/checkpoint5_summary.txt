@@ -1,0 +1,62 @@
+# Checkpoint 5 – Improvement and Retesting Summary
+
+## 1. Objective
+
+The objective was to improve the grounded assistant using observations from initial testing and verify that the changes did not break existing functionality.
+
+## 2. Improvement Made
+
+System Prompt V1 was reviewed and System Prompt V2 was created.
+
+The main improvement was to prevent the assistant from making claims stronger than the handbook.
+
+Example:
+- V1: "Prior experience is not required."
+- Handbook: "Beginners are welcome."
+- V2: Preserves the handbook's exact meaning without making an unsupported assumption.
+
+## 3. Retesting Results
+
+Metric	V1	V2
+Test cases	15	18
+Recorded test cases	15	18
+Failed cases	0	0
+Total score	89/90	108/108
+Score percentage	98.89%	100%
+
+V2 includes all 15 original questions and 3 additional questions.
+
+Note: V1 received a Support Score of 1 in Q04 because the response made a claim stronger than the handbook wording. The V1 score was therefore revised from 90/90 to 89/90.
+
+## 4. Regression Check
+
+All 15 original questions were retested with V2.
+
+No failed test cases were recorded. However, Q17 contained an ambiguity-related observation that may require further improvement.
+
+## 5. Remaining Issue
+
+Q17 showed that the assistant could clarify an ambiguous question more carefully instead of beginning with a direct "Yes."
+
+This observation is recorded for future improvement.
+
+## 6. Deliverables
+
+- System_Prompt_v1.txt
+- System_Prompt_v2.txt
+- Prototype_Transcript_v1.txt
+- Prototype_Transcript_v2.txt
+- evaluation_sheet.csv
+- evaluation_sheet_v2.csv
+- comparison_v1_v2.txt
+- change_log_v1_v2.txt
+- escalation_design.txt
+- regression_check.txt
+
+## 7. Conclusion
+
+System Prompt V2 improved the assistant's handling of unsupported assumptions while retaining its tested performance on the original questions.
+
+Additional tests also examined ambiguity and adversarial instructions.
+
+The results show improvement within the prepared test set, but they do not guarantee perfect performance in every possible situation.

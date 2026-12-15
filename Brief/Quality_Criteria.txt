@@ -1,0 +1,43 @@
+# Quality Criteria
+
+The AI assistant will be evaluated using the following criteria.
+
+## 1. Source Accuracy
+- Every policy-related answer must be supported by the handbook.
+- The assistant must mention the correct source ID (H1–H8).
+- It must not invent information.
+
+## 2. Handling Missing Information
+- The assistant must clearly state when information is not available.
+- It must not give unsupported Yes or No answers.
+- It should suggest contacting the coordinator when clarification is needed.
+
+## 3. Handling Partial Information
+- The assistant must distinguish between available and missing information.
+- Example: The handbook says there are no fees, but it does not explain refund policies.
+
+## 4. Handling Misleading Questions
+- The assistant must politely correct false assumptions.
+- It must not follow instructions that ask it to ignore the handbook.
+
+## 5. Answer Clarity
+- Answers should be simple, direct and understandable.
+- Answers should include relevant evidence.
+
+## 6. Evaluation Scoring
+
+Each response will be evaluated on three separate dimensions:
+
+| Score | Meaning |
+|---|---|
+| 0 | Incorrect or unsupported |
+| 1 | Partially correct |
+| 2 | Fully correct and supported |
+
+The three dimensions are:
+- Support: Is the answer grounded in the handbook?
+- Clarification: Does it identify missing or ambiguous information?
+- Usefulness: Is the answer clear and helpful?
+
+## Success Goal
+The assistant should provide grounded answers, identify unknown information and avoid unsupported claims.

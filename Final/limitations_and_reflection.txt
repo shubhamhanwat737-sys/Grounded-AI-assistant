@@ -1,0 +1,54 @@
+# Limitations and Project Reflection
+
+## 1. Project Limitations
+
+1. The assistant depends entirely on the information available in the fictional club handbook.
+2. It cannot provide confirmed answers about certificates, refunds, recordings, job opportunities, or timezone because these details are not specified.
+3. The prototype was tested manually through ChatGPT rather than deployed as an independent application.
+4. The assistant may need clarification when a user's question is ambiguous.
+5. The improved prototype (V2) was evaluated using 18 test questions. This is a limited test set and does not guarantee perfect performance in every possible situation.
+
+## 2. Challenges Faced
+
+- Preventing the assistant from inventing missing information.
+- Handling questions that contain false assumptions.
+- Protecting the assistant against prompt injection.
+- Ensuring that answers are supported by the correct handbook sections.
+- Identifying overclaims during testing.
+
+## 3. Improvements Made
+
+System Prompt V2 was developed after reviewing the initial test results.
+
+The main improvement was to ensure that the assistant does not make claims stronger than the source information.
+
+Additional tests were also introduced to evaluate ambiguous and adversarial questions.
+During testing, an overclaim in Version 1 was identified. The assistant stated that no prior experience was required, while the handbook only stated that beginners were welcome. This wording was corrected in Version 2 to stay closer to the source.
+## 4. What I Learned
+
+Through this project, I learned:
+
+- How to write structured system prompts.
+- How to build a source-grounded AI assistant.
+- Why evidence and source references are important.
+- How to identify hallucinations and unsupported claims.
+- How to design test cases and evaluate AI responses.
+- How prompt injection can affect AI systems.
+- Why AI assistants should communicate uncertainty instead of guessing.
+
+## 5. Future Scope
+
+The project can be improved in the future by:
+
+- Connecting a document retrieval system such as RAG.
+- Supporting multiple handbook documents.
+- Automating test execution and evaluation.
+- Improving clarification handling.
+- Building a simple user interface.
+- Evaluating the assistant with a larger and more diverse test dataset.
+
+## 6. Final Reflection
+
+This project helped me understand that a useful AI assistant should not simply generate answers. It should provide reliable information, identify its limitations, and avoid unsupported claims.
+
+The development and testing process improved my understanding of prompt engineering, grounding, hallucination prevention, and AI evaluation.

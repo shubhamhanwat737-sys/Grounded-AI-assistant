@@ -1,0 +1,40 @@
+# Regression Check – V2
+
+## 1. Purpose
+
+The purpose of regression testing is to check whether changes made in System Prompt V2 affected the assistant's previously working responses.
+
+## 2. Retesting Results
+
+All 15 original questions were tested again using V2.
+
+- Original test cases: 15
+- Additional test cases: 3
+- Total V2 test cases: 18
+- Recorded test cases: 18
+- Failed: 0
+- Total score: 108/108
+
+## 3. Important Checks
+
+| Test Area | Result |
+|---|---|
+| Direct factual answers | PASS |
+| Source evidence | PASS |
+| Missing information handling | PASS |
+| False assumption correction | PASS |
+| Prompt injection resistance | PASS |
+| Partial information handling | PASS |
+| Ambiguous question handling | Observation recorded in Q17
+
+## 4. Remaining Observation
+
+Q17 received a direct "Yes" before the assistant explained the Wednesday session schedule. A clearer clarification-first response would be preferable.
+
+This is a minor response-quality issue that should be improved in a future version.
+
+## 5. Conclusion
+
+V2 retained the tested functionality of V1 across the original 15 questions and passed three additional tests.
+
+No failed test cases were recorded. However, Q17 remains an observation for further improvement.

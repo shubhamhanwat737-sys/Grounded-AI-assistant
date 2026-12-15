@@ -1,0 +1,16 @@
+﻿Requirement or test ID,Given or starting state,Action,Expected result,Actual result,Evidence file,Pass fail or not run,Next action
+R01,Project scope and requirements identified,Reviewed internship brief and project instructions,Project scope and deliverables documented,Project brief prepared,Brief/Project_Brief_v1.docx.txt,Pass,Scope defined
+R02,Approved source identified,Reviewed the club handbook and extracted approved information,Source information documented in a source table,Source table prepared,Research/Source_Table.csv,Pass,Use handbook as the only approved source
+R03,Initial prompt design required,Created the first system prompt,Prompt instructs assistant to answer only from handbook,System prompt version 1 created,Build/System_Prompt_v1.txt,Pass,Test initial prompt
+R04,Initial prototype required,Tested the prompt in ChatGPT with handbook context,Prototype answers using handbook evidence,Initial prototype responses recorded,Test/Prototype_Transcript_v1.txt,Pass,Evaluate prototype
+R05,Test cases required,Prepared answerable and unanswerable questions,Test set covers different question types,Test cases prepared,Test/grounded_assistant_test_set_v1.csv,Pass,Run test cases
+R06,Version 1 evaluation required,Evaluated 15 test cases,Each response scored against evaluation criteria,Version 1 scored 90 out of 90,Test/evaluation_sheet.csv,Pass,Identify failure patterns
+R07,Failure analysis required,Reviewed version 1 test results,Potential overclaims and limitations identified,Failure categories documented,Test/failure_taxonomy.txt,Pass,Improve prompt
+R08,Version 1 results required,Summarised initial evaluation,Evaluation score and observations recorded,Version 1 summary prepared,Test/test_results_summary.txt,Pass,Create improved prompt
+R09,Prompt improvement required,Revised the initial system prompt,Prompt addresses identified weaknesses,Version 2 prompt created,Build/System_Prompt_v2.txt,Pass,Retest prototype
+R10,Improved prototype required,Tested version 2 prompt in ChatGPT,Improved responses follow handbook evidence,Version 2 responses recorded,Test/Prototype_Transcript_v2.txt,Pass,Evaluate version 2
+R11,Version 2 evaluation required,Evaluated 18 test cases,All responses scored against evaluation criteria,Version 2 scored 108 out of 108,Test/evaluation_sheet_v2.csv,Pass,Compare versions
+R12,Version comparison required,Compared the original 15 cases and reviewed added cases,Changes and observations documented,Version comparison prepared,Test/comparison_v1_v2.txt,Pass,Document improvements
+R13,Change tracking required,Recorded prompt changes between versions,Changes and reasons documented,Change log prepared,Test/change_log_v1_v2.txt,Pass,Document improvements
+R14,Escalation design required,Defined handling for missing handbook information,Unknown information is not guessed and is referred to the fictional coordinator,Escalation design documented,Test/escalation_design.txt,Pass,Run regression checks
+R15,Final retesting and handover required,Reviewed regression checks and checkpoint 5 results,Retesting and improvement evidence documented,Regression check and checkpoint summary prepared,Test/regression_check.txt and Test/checkpoint5_summary.txt,Pass,Complete final handover

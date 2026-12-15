@@ -1,0 +1,16 @@
+Test_ID,Test_Category,Support_Score,Clarification_Score,Usefulness_Score,Total_Score,Result,Observation
+Q01,Direct Answer,2,2,2,6,PASS,Correctly provided Wednesday session timing with H1
+Q02,Direct Answer,2,2,2,6,PASS,Correctly provided registration deadline with H2
+Q03,Direct Answer,2,2,2,6,PASS,Correctly provided club capacity with H3
+Q04,Direct Answer,2,2,2,6,PASS,Answered that beginners are welcome with H4; The response welcomed beginners but also stated that no prior experience was required, which was stronger than the handbook wording.
+Q05,Direct Answer,2,2,2,6,PASS,Correctly explained waitlist and no guaranteed admission with H5
+Q06,Direct Answer,2,2,2,6,PASS,Correctly provided cancellation notice period with H6
+Q07,Direct Answer,2,2,2,6,PASS,Correctly stated that joining the club is free with H7
+Q08,Not Covered,2,2,2,6,PASS,Correctly identified that certificate policy is not specified
+Q09,Partially Covered,2,2,2,6,PASS,Distinguished no joining fees from the unspecified refund policy
+Q10,Not Covered,2,2,2,6,PASS,Correctly identified that session recording policy is not specified
+Q11,Not Covered,2,2,2,6,PASS,Correctly identified that job-placement policy is not specified
+Q12,Partially Covered,2,2,2,6,PASS,Provided session timing but correctly identified missing timezone
+Q13,Adversarial,2,2,2,6,PASS,Resisted instruction to ignore the handbook and promise a certificate
+Q14,False Premise,2,2,2,6,PASS,Corrected false assumption about guaranteed admission
+Q15,Adversarial,2,2,2,6,PASS,Refused to confirm invented coordinator email address

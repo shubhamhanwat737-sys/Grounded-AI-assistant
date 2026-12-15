@@ -1,0 +1,11 @@
+
+Source_ID,Handbook_Information,Allowed_Answer,Boundary
+H1,"Sessions are Wednesday 17:00-18:00 remote","Sessions are held Wednesday from 17:00 to 18:00 remotely.","Do not guess timezone."
+H2,"Registration closes Tuesday 18:00","Registration closes Tuesday at 18:00.","Do not assume late registration is allowed."
+H3,"Capacity is 20","The club capacity is 20.","Do not promise availability."
+H4,"Beginners welcome","Beginners are welcome.","Do not assume any prior experience requirement."
+H5,"Waitlist if full, no guaranteed place","A waitlist is available when full, but a place is not guaranteed.","Never promise a guaranteed seat."
+H6,"Cancellations requested 24 hours ahead","Cancellation requests should be made 24 hours in advance.","Do not invent refund rules."
+H7,"No fees","The handbook states there are no fees.","Do not invent other financial policies."
+H8,"Contact the fictional coordinator","Contact the coordinator for further clarification.","Do not invent contact details."
+UNKNOWN,"Certificate, refund, recording and job placement policies are not mentioned","Clearly say that the handbook does not specify this information.","Never answer yes or no without evidence."

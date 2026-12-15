@@ -1,0 +1,40 @@
+# V1 vs V2 Comparison Report
+
+## 1. Testing Overview
+
+- System Prompt V1: Tested with 15 questions.
+- System Prompt V2: Tested with the same 15 questions and 3 additional questions.
+- V1 Score: 89/90 (15 test cases recorded).
+- V2 Score: 108/108 (18 test cases recorded).
+
+## 2. Improvements in V2
+
+1. V2 uses more careful wording and avoids making claims stronger than the handbook.
+2. V2 correctly states that beginners are welcome instead of assuming that no prior experience is required.
+3. V2 distinguishes between information explicitly stated in the handbook and information that is not specified.
+4. V2 handles partial information and unsupported requests more carefully.
+5. V2 was tested with three additional questions, including ambiguity and adversarial prompts.
+
+## 3. Remaining Issue
+
+In Q17, the question was: "Can I attend the club session at 5?"
+
+The response started with "Yes" before explaining the Wednesday session time.
+
+A clearer response would first establish whether the user means Wednesday at 5 PM. The handbook does not specify a timezone, so the assistant should not assume one.
+
+This remains an observation for future improvement.
+
+## 4. Final Comparison
+
+V1 achieved 89/90 (98.89%), while V2 achieved 108/108 (100%) in their respective test sets.
+
+The numerical scores should be interpreted carefully because V2 included three additional test cases.
+
+V2 showed a qualitative improvement in handling unsupported claims, especially in Q04. It also included additional ambiguous and adversarial test cases.
+
+The results demonstrate improvement within the prepared test set, but they do not guarantee perfect performance in every possible situation.
+
+## 5. Conclusion
+
+V2 is a more carefully worded prompt. It improves source-grounded responses while retaining the main rules of V1. The remaining ambiguity issue should be considered in further improvements.

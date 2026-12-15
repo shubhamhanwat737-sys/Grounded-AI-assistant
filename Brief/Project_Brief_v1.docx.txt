@@ -1,0 +1,39 @@
+# Project Brief
+
+**Project Title:** Build an Assistant That Refuses to Answer What It Does Not Know
+
+## 1. Problem Statement
+The objective of this project is to build an AI assistant that answers questions using only the information provided in a fictional club handbook.
+
+The assistant must not invent information or make unsupported promises.
+
+## 2. Project Objective
+- Answer questions using the handbook.
+- Mention the relevant source ID (H1–H8) with supported answers.
+- Clearly identify information that is not available.
+- Handle partially covered questions carefully.
+- Correct false assumptions made by users.
+
+## 3. Knowledge Source
+The only authoritative source is the provided `handbook.txt`, containing eight claims (H1–H8).
+
+## 4. Intended Users
+Students who want information about the fictional club's sessions, registration, capacity and policies.
+
+## 5. Project Scope
+**Included:**
+- Answering handbook-related questions.
+- Providing source references.
+- Identifying missing information.
+- Handling ambiguous and misleading questions.
+
+**Not included:**
+- Inventing missing policies.
+- Guessing coordinator contact details.
+- Making unsupported promises about certificates, refunds, recordings or job placement.
+
+## 6. Expected Outcome
+A working grounded AI assistant that gives evidence-based answers and clearly communicates when the handbook does not provide enough information.
+
+## 7. Limitations
+The assistant's knowledge is limited to the supplied handbook. Information not mentioned in the handbook must remain unknown.

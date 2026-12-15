@@ -1,0 +1,49 @@
+# Change Log – System Prompt V1 to V2
+
+## 1. Reason for Improvement
+
+During V1 testing, Q04 showed a possible overclaim.
+
+The handbook stated: "Beginners are welcome."
+
+However, the assistant responded: "Prior experience is not required."
+
+This response was stronger than the actual handbook statement.
+
+## 2. Changes Made in V2
+
+| Area | V1 | V2 |
+|---|---|---|
+| Source grounding | Use only handbook facts | Use only handbook facts and clearly distinguish stated information from assumptions |
+| Evidence | Cite source IDs | Cite relevant source IDs |
+| Unsupported claims | Avoid inventing information | Explicitly avoid claims stronger than the source |
+| Beginner eligibility | Could overinterpret H4 | Preserve the exact meaning of H4 |
+| Missing information | State when information is unavailable | Clearly separate known and missing information |
+| Ambiguous questions | Ask for clarification when needed | Retain clarification rule and test it further |
+
+## 3. Expected Improvement
+
+- Reduce unsupported assumptions.
+- Improve accuracy of answers.
+- Handle missing information more clearly.
+- Avoid making stronger claims than the handbook supports.
+- Resist adversarial prompt instructions.
+
+## 4. Retesting
+
+V2 was tested using all 15 original questions and 3 additional questions.
+
+- V1: 15 test cases, 89/90 (98.89%).
+- V2: 18 test cases, 108/108 (100%).
+
+Note: V1 received a lower Support Score in Q04 because its response made a claim stronger than the handbook wording.
+
+## 5. Remaining Issue
+
+Q17 showed that an ambiguous question may receive an overly direct "Yes" before the relevant condition is explained.
+
+This issue should be considered in the next improvement.
+
+## 6. Summary
+
+V2 improves the wording and grounding rules of V1. The improvement is supported by the correction in Q04 and additional testing. However, the scores alone do not establish that V2 is better because the test sets have different sizes.

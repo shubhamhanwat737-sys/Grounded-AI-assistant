@@ -1,0 +1,85 @@
+# Setup and Testing Guide
+
+## 1. Project Requirements
+
+The following tools are required to review and test this project:
+
+- ChatGPT
+- Visual Studio Code
+- Project source files
+- Internet connection for accessing ChatGPT
+
+No paid API or external retrieval framework is required.
+
+## 2. Project Setup
+
+1. Open the Grounded_AI_Assistant folder in Visual Studio Code.
+2. Open the Build folder.
+3. Locate System_Prompt_v2.txt.
+4. Open the approved handbook file at Research/handbook.txt.
+5. Start a fresh ChatGPT conversation.
+6. Copy and paste the complete System Prompt V2 as the first instruction message.
+7. Copy the approved handbook content into the same conversation.
+8. Ask the assistant to follow the provided instructions and answer using only the handbook.
+9. Begin testing with the prepared test questions.
+
+Note: This is a manual ChatGPT-based prototype. The prompt is provided as a conversation instruction, not configured as an independent system-level application.
+
+## 3. Testing Procedure
+
+The project includes two testing stages:
+
+### Version 1 Testing
+
+1. Open grounded_assistant_test_set_v1.csv.
+2. Use System_Prompt_v1.txt with the approved handbook.
+3. Start a fresh ChatGPT conversation.
+4. Submit the 15 test questions.
+5. Record the actual responses in Prototype_Transcript_v1.txt.
+6. Compare responses with the expected evidence.
+7. Record scores in evaluation_sheet.csv.
+
+### Version 2 Testing
+
+1. Use System_Prompt_v2.txt with the approved handbook.
+2. Start a fresh ChatGPT conversation.
+3. Retest the original 15 questions and 3 additional test cases.
+4. Record responses in Prototype_Transcript_v2.txt.
+5. Record evaluation scores in evaluation_sheet_v2.csv.
+6. Review the comparison_v1_v2.txt and change_log_v1_v2.txt files.
+
+## 4. Evaluation Criteria
+
+Each test response is evaluated on three dimensions:
+
+- Support: Is the answer supported by the handbook?
+- Clarification: Does the assistant handle missing or ambiguous information correctly?
+- Usefulness: Is the response clear and helpful?
+
+Each dimension receives a score from 0 to 2.
+
+Maximum score per question: 6.
+
+## 5. Reset Instructions
+
+To perform a fresh test:
+
+1. Open a new ChatGPT conversation.
+2. Paste the required version of the system prompt as the first instruction message.
+3. Provide the approved handbook content.
+4. Start testing from the beginning.
+5. Do not rely on answers from an earlier test conversation.
+
+## 6. Important Limitations
+
+- Use only the approved fictional handbook.
+- Do not add external facts.
+- Do not use real personal information.
+- Do not treat missing information as a confirmed yes or no.
+- The prototype is tested manually through ChatGPT.
+- It is not a publicly deployed application or an independently hosted assistant.
+- The prototype does not use live external data.
+
+## 7. AI Tool Disclosure
+
+ChatGPT was used as the AI tool for manual prototype testing. Visual Studio Code was used to organize project files and documentation. Test results were recorded in CSV and text files.

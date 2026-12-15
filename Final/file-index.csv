@@ -1,0 +1,16 @@
+﻿File or URL,Purpose,Open or run steps,Version,Access checked
+Research/handbook.txt,Approved fictional club handbook,Open in VS Code to read approved facts and limitations,Source v1,Present in Research folder
+Research/Source_Table.csv,Reference table mapping handbook evidence,Open in VS Code or Excel to review source entries,Source v1,Present in Research folder
+Build/System_Prompt_v1.txt,Initial grounded assistant instructions,Open in VS Code to review version 1 prompt,Prompt v1,Present in Build folder
+Build/System_Prompt_v2.txt,Improved grounded assistant instructions,Open in VS Code to review version 2 prompt,Prompt v2,Present in Build folder
+Test/grounded_assistant_test_set_v1.csv,Test questions and expected evidence,Open in VS Code or Excel to review test cases,Test set v1,Present in Test folder
+Test/Prototype_Transcript_v1.txt,Initial ChatGPT prototype test responses,Open in VS Code to review recorded responses,Prototype v1,Present in Test folder
+Test/Prototype_Transcript_v2.txt,Improved ChatGPT prototype test responses,Open in VS Code to review recorded responses,Prototype v2,Present in Test folder
+Test/evaluation_sheet.csv,Evaluation results for version 1,Open in VS Code or Excel to review scores,Evaluation v1,Present in Test folder
+Test/evaluation_sheet_v2.csv,Evaluation results for version 2,Open in VS Code or Excel to review scores,Evaluation v2,Present in Test folder
+Final/README.md,Project overview and handover information,Open in VS Code to read project documentation,Final v1,Present in Final folder
+Final/setup_and_testing_guide.txt,Instructions for project setup and testing,Open in VS Code to review setup and testing steps,Final v1,Present in Final folder
+Final/limitations_and_reflection.txt,Project limitations challenges learning and future scope,Open in VS Code to review project reflection,Final v1,Present in Final folder
+Final/evidence_index.txt,Index of project evidence and folder contents,Open in VS Code to locate project evidence,Final v1,Present in Final folder
+Final/demo_script.txt,Script for demonstrating the grounded assistant,Open in VS Code to follow the project demonstration,Final v1,Present in Final folder
+Final/file-index.csv,Index of important project files and their locations,Open in VS Code or Excel to review the file index,Final v1,Present in Final folder

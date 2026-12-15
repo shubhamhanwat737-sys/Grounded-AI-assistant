@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grounded Club Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="assistant-panel">
+      <header class="header">
+        <div class="brand-mark">G</div>
+        <div>
+          <p class="eyebrow">FICTIONAL CLUB HANDBOOK</p>
+          <h1>Grounded Assistant</h1>
+        </div>
+        <span class="status"><i></i> Ready</span>
+      </header>
+
+      <div id="chat" class="chat" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">G</div>
+          <div class="bubble">
+            <p>Hello! I can answer questions using only the approved club handbook.</p>
+            <div class="suggestions">
+              <button>When are sessions held?</button>
+              <button>Can beginners join?</button>
+              <button>How much does it cost?</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <form id="question-form" class="composer">
+        <input id="question" autocomplete="off" placeholder="Ask a question about the club…" aria-label="Your question" />
+        <button type="submit" aria-label="Send question">➤</button>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
